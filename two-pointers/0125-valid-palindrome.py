@@ -2,10 +2,14 @@
 125. Valid Palindrome (Easy)
 https://leetcode.com/problems/valid-palindrome/
 
-Idea: (write this in your own words once it works)
+Idea: Put a pointer at each end of the string and compare the two characters,
+moving both towards the middle until they meet.
+- skip any character that isn't a letter or number (spaces, punctuation)
+- compare in lowercase, so "A" and "a" count as the same
+If any pair doesn't match, it's not a palindrome.
 
-Time:
-Space:
+Time:  O(n)  - a single loop; each character is visited at most once
+Space: O(1)  - only two pointers (left, right) are stored, whatever the string length
 """
 
 
