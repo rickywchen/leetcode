@@ -11,3 +11,4 @@ Each file explains the idea and the time/space complexity.
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | [Python](stacks/0020-valid-parentheses.py) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | [Python](two-pointers/0125-valid-palindrome.py) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | One pass / running minimum | [Python](sliding-window/0121-best-time-to-buy-and-sell-stock.py) |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary search | [Python](binary-search/0704-binary-search.py) |
